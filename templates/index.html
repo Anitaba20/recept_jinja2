@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Recepty</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Recepty</h1>
+
+    <div class="index-recepty">
+
+        <div class="jedlo">
+            <img src="{{ url_for('static', filename='kotleta.jpg') }}"
+                 alt="Bravčové kotlety">
+
+            <a href="/kotleta">
+                Bravčové kotlety s cibuľovou omáčkou
+            </a>
+        </div>
+
+        <div class="jedlo">
+            <img src="{{ url_for('static', filename='sacher.jpg') }}"
+                 alt="Sacherova torta">
+
+            <a href="/sacher">
+                Sacherova torta
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

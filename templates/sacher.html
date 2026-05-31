@@ -2,14 +2,16 @@
 <html lang="sk">
 <head>
     <meta charset="UTF-8">
-    <title>sacherova torta</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Sacherova torta</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
 <div class="container">
 
-    <a class="spat" href="index.html">← Späť na recepty</a>
+    <a class="spat" href="/">← Späť na recepty</a>
 
     <header class="uvod">
 
@@ -25,11 +27,11 @@
         </div>
 
         <div class="uvod-image">
-            <img src="sacher1.jpg" alt="Sacherova torta">
+            <img src="{{ url_for('static', filename='sacher1.jpg') }}"
+                 alt="Sacherova torta">
         </div>
 
     </header>
-
 
     <main class="obsah">
 
@@ -62,7 +64,6 @@
                 <li>15 g masla</li>
             </ul>
         </section>
-
 
         <section class="postup">
             <h2>Postup prípravy</h2>

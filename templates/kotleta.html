@@ -2,14 +2,16 @@
 <html lang="sk">
 <head>
     <meta charset="UTF-8">
-    <title>bravčové kotlety</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Bravčové kotlety</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
 <div class="container">
 
-    <a class="spat" href="index.html">← Späť na recepty</a>
+    <a class="spat" href="/">← Späť na recepty</a>
 
     <header class="uvod">
 
@@ -24,11 +26,11 @@
         </div>
 
         <div class="uvod-image">
-            <img src="kotleta1.jpg" alt="Bravčové kotlety">
+            <img src="{{ url_for('static', filename='kotleta1.jpg') }}"
+                 alt="Bravčové kotlety">
         </div>
 
     </header>
-
 
     <main class="obsah">
 
